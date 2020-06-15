@@ -1,0 +1,1 @@
+https://github.com/technologicgroup/cluster-boost/blob/master/examples/example-01/src/main/java/com/technologicgroup/cluster/examples/ClusterReadyConsumer.java
